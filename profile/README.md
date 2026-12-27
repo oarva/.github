@@ -13,4 +13,4 @@ Bugs and improvement suggestions for any product: [oarva/feedback](https://githu
 
 Talk to an engineer: [root@avrao.com](mailto:root@avrao.com) · [t.me/avracom](https://t.me/avracom)
 
-Run by AVRAO SRL, Romania · [avrao.com](https://avrao.com)
+Run by AVRAO SRL · [avrao.com](https://avrao.com)
