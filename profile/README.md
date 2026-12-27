@@ -1,8 +1,4 @@
-# Avra
-
-Create as you Think.
-
-Software for people who work in the terminal:
+# Avra | Create as you Think
 
 - **Avra [code]** — a fast, private, terminal-first agent harness · [avrao.com/code](https://avrao.com/code)
 - **Avra eNg** — engineering services, the custom-build arm · [avrao.com/eng](https://avrao.com/eng)
